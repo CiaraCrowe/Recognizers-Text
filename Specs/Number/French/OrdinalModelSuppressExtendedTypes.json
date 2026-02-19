@@ -1,0 +1,151 @@
+[
+  {
+    "Input": "supprimez la dernière phrase du note",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Tu veux dire \"prochain \"ou \"dernier \"?",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Montrez-moi l’antépénultième.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Montrez-moi l’avant-dernier.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Montrez-moi le pénultième.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Montre-moi l’avant-dernier.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Montrez-moi celle d’avant la dernière.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Montre-moi le pénultième.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Supprimez la dernière phrase.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Montrez-moi la précédente.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Montrez-moi la suivante.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Je veux les deux derniers livres.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Je veux le dernier livre.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Je veux les 3 prochains livres.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Donnez-moi le prochain objet.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Je veux le dernier biscuit.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Je veux l’avant-dernier.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Tournez à la page précédente.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "J’aime les deux premiers livres.",
+    "NotSupported": "dotnet, javascript, python, java",
+    "Results": [
+      {
+        "Text": "premiers",
+        "Start": 16,
+        "End": 24,
+        "TypeName": "ordinal",
+        "Resolution": {
+          "offset": "1",
+          "relativeTo": "start",
+          "value": "1"
+        }
+      }
+    ]
+  },
+  {
+    "Input": "J'ai besoin des 3 prochains livres.",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Celui d’avant le dernier est correct",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Je parlais de l’avant-dernier",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Je parlais de l’actuel un",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "Regardez la page actuelle",
+    "NotSupported": "javascript, python, java",
+    "Results": []
+  },
+  {
+    "Input": "tierce",
+    "NotSupported": "javascript, python, java",
+    "Results": [
+      {
+        "Text": "tierce",
+        "TypeName": "ordinal",
+        "Resolution": {
+          "value": "3",
+          "offset":"3",
+          "relativeTo":"start"
+        },
+        "Start": 0,
+        "End": 5
+      }
+    ]
+  }
+]

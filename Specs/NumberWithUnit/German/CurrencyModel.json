@@ -1,0 +1,631 @@
+[
+  {
+    "Input": "3 $",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 $",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "3",
+          "unit": "Dollar"
+        },
+        "Start": 0,
+        "End": 2
+      }
+    ]
+  },
+  {
+    "Input": "3 €",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 €",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "3",
+          "unit": "Euro"
+        },
+        "Start": 0,
+        "End": 2
+      }
+    ]
+  },
+  {
+    "Input": "3 USD",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 usd",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "3",
+          "unit": "United States dollar"
+        },
+        "Start": 0,
+        "End": 4
+      }
+    ]
+  },
+  {
+    "Input": "17 dollar",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "17 dollar",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "17",
+          "unit": "Dollar"
+        },
+        "Start": 0,
+        "End": 8
+      }
+    ]
+  },
+  {
+    "Input": "sieben Euro",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "sieben euro",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "7",
+          "unit": "Euro"
+        },
+        "Start": 0,
+        "End": 10
+      }
+    ]
+  },
+  {
+    "Input": "30 kambodschanische Riel",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "30 kambodschanische riel",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "30",
+          "unit": "Cambodian riel"
+        },
+        "Start": 0,
+        "End": 23
+      }
+    ]
+  },
+  {
+    "Input": "75 Millionen Dollar",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "75 millionen dollar",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "75000000",
+          "unit": "Dollar"
+        },
+        "Start": 0,
+        "End": 18
+      }
+    ]
+  },
+  {
+    "Input": "Das finnische Konglomerat Nokia oy ab sagte, es habe eine Einigung erzielt, dass niederländische Unternehmen Nkf Kabel b.v. für 420000000 finnische Mark zu kaufen.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "420000000 finnische mark",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "420000000",
+          "unit": "Finnish markka"
+        },
+        "Start": 128,
+        "End": 151
+      }
+    ]
+  },
+  {
+    "Input": "National zahlte Siegel und Shuster 94.000 $, damit alle klagen fallen gelassen werden.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "94.000 $",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "94000",
+          "unit": "Dollar"
+        },
+        "Start": 35,
+        "End": 42
+      }
+    ]
+  },
+  {
+    "Input": "National zahlte Siegel und Shuster 94.000 $, um alle klagen fallen zu lassen.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "94.000 $",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "94000",
+          "unit": "Dollar"
+        },
+        "Start": 35,
+        "End": 42
+      }
+    ]
+  },
+  {
+    "Input": "Das dürften ca. 99$ pro Kopf sein.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "99$",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "99",
+          "unit": "Dollar"
+        },
+        "Start": 16,
+        "End": 18
+      }
+    ]
+  },
+  {
+    "Input": "94£",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "94£",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "94",
+          "unit": "Pound"
+        },
+        "Start": 0,
+        "End": 2
+      }
+    ]
+  },
+  {
+    "Input": "General Dynamics Services Co., eine Abteilung der General Dynamics Corp., hat einen 48 Millionen Dollar Vertrag, zur Errichtung von Wartungseinrichtungen für Kettenfahrzeuge der Armee, gewonnen.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "48 millionen dollar",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "48000000",
+          "unit": "Dollar"
+        },
+        "Start": 84,
+        "End": 102
+      }
+    ]
+  },
+  {
+    "Input": "Der Preis für einen zweiten Simulator liegt bei 16,4 Millionen kanadischen Dollar.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "16,4 millionen kanadischen dollar",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "16400000",
+          "unit": "Canadian dollar"
+        },
+        "Start": 48,
+        "End": 80
+      }
+    ]
+  },
+  {
+    "Input": "bard / ems hatte 1988 Verkäufe mit einem Wert von rund 14 Millionen Dollar, sagte Birchter.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "14 millionen dollar",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "14000000",
+          "unit": "Dollar"
+        },
+        "Start": 55,
+        "End": 73
+      }
+    ]
+  },
+  {
+    "Input": "Preise starten bei 12.345$.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "12.345$",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "12345",
+          "unit": "Dollar"
+        },
+        "Start": 19,
+        "End": 25
+      }
+    ]
+  },
+  {
+    "Input": "Der Haushalt beläuft sich auf 12 500 EUR.",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "12 500 eur",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "12500",
+          "unit": "Euro"
+        },
+        "Start": 30,
+        "End": 39
+      }
+    ]
+  },
+  {
+    "Input": "Der Wert dieses Unternehmens liegt bei 2,5 Mio USD",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "2,5 mio usd",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "2500000",
+          "unit": "United States dollar"
+        },
+        "Start": 39,
+        "End": 49
+      }
+    ]
+  },
+  {
+    "Input": "Der Umsatz sank in der zweiten Jahreshälfte um 27% auf 300 000 GBP",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "300 000 gbp",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "300000",
+          "unit": "British pound"
+        },
+        "Start": 55,
+        "End": 65
+      }
+    ]
+  },
+  {
+    "Input": "Hast du mal einen Euro für mich?",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "einen euro",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "1",
+          "unit": "Euro"
+        },
+        "Start": 12,
+        "End": 21
+      }
+    ]
+  },
+  {
+    "Input": "Hast du zwei Euro für mich?",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "zwei euro",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "2",
+          "unit": "Euro"
+        },
+        "Start": 8,
+        "End": 16
+      }
+    ]
+  },
+  {
+    "Input": "zwei Euro fünfzig",
+    "NotSupported": "javascript,dotnet,java",
+    "Results": [
+      {
+        "Text": "zwei euro fünfzig",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "2,5",
+          "unit": "Euro"
+        },
+        "Start": 0,
+        "End": 16
+      }
+    ]
+  },
+  {
+    "Input": "zwei Euro und fünfzig cent",
+    "NotSupported": "java, javascript",
+    "Results": [
+      {
+        "Text": "zwei euro und fünfzig cent",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "2,5",
+          "unit": "Euro"
+        },
+        "Start": 0,
+        "End": 25
+      }
+    ]
+  },
+  {
+    "Input": "siebenhundert Euro",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "siebenhundert euro",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "700",
+          "unit": "Euro"
+        },
+        "Start": 0,
+        "End": 17
+      }
+    ]
+  },
+  {
+    "Input": "achtundsiebzig Millionen Dollar",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "achtundsiebzig millionen dollar",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "78000000",
+          "unit": "Dollar"
+        },
+        "Start": 0,
+        "End": 30
+      }
+    ]
+  },
+  {
+    "Input": "try the Dollar haben sie gesagt",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "dollar",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": null,
+          "unit": "Dollar"
+        },
+        "Start": 8,
+        "End": 13
+      }
+    ]
+  },
+  {
+    "Input": "für drei Dollar können sie jetzt das SOS Signal senden",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "drei dollar",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "3",
+          "unit": "Dollar"
+        },
+        "Start": 4,
+        "End": 14
+      }
+    ]
+  },
+  {
+    "Input": "100 indische Rupien",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "100 indische rupien",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "100",
+          "unit": "Indian rupee"
+        },
+        "Start": 0,
+        "End": 18
+      }
+    ]
+  },
+  {
+    "Input": "1000 Rupien",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "1000 rupien",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "1000",
+          "unit": "Rupee"
+        },
+        "Start": 0,
+        "End": 10
+      }
+    ]
+  },
+  {
+    "Input": "siebenhundert-Euro",
+    "NotSupported": "java, javascript",
+    "Results": [
+      {
+        "Text": "siebenhundert-euro",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "700",
+          "unit": "Euro"
+        },
+        "Start": 0,
+        "End": 17
+      }
+    ]
+  },
+  {
+    "Input": "es kostet nur 15 Dollar und 15 Cent.",
+    "NotSupported": "javascript, java",
+    "Results": [
+      {
+        "Text": "15 dollar und 15 cent",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "15,15",
+          "unit": "Dollar"
+        },
+        "Start": 14,
+        "End": 34
+      }
+    ]
+  },
+  {
+    "Input": "es kostet nur dreizehn Euro und fünfundvierzig Cent.",
+    "NotSupported": "javascript, java",
+    "Results": [
+      {
+        "Text": "dreizehn euro und fünfundvierzig cent",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "13,45",
+          "unit": "Euro"
+        },
+        "Start": 14,
+        "End": 50
+      }
+    ]
+  },
+  {
+    "Input": "es kostet nur 15 Dollar und 15.",
+    "NotSupported": "javascript, java",
+    "Results": [
+      {
+        "Text": "15 dollar und 15",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "15,15",
+          "unit": "Dollar"
+        },
+        "Start": 14,
+        "End": 29
+      }
+    ]
+  },
+  {
+    "Input": "es kostet nur 15 Dollar 50.",
+    "NotSupported": "javascript, java",
+    "Results": [
+      {
+        "Text": "15 dollar 50",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "15,5",
+          "unit": "Dollar"
+        },
+        "Start": 14,
+        "End": 25
+      }
+    ]
+  },
+  {
+    "Input": "usd$ 15",
+    "NotSupported": "javascript, python, java",
+    "Results": [
+      {
+        "Text": "usd$ 15",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "15",
+          "unit": "United States dollar",
+          "isoCurrency": "USD"
+        },
+        "Start": 0,
+        "End": 6
+      }
+    ]
+  },
+  {
+    "Input": "mxn$ 15",
+    "NotSupported": "javascript, python, java",
+    "Results": [
+      {
+        "Text": "mxn$ 15",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "15",
+          "unit": "Mexican peso",
+          "isoCurrency": "MXN"
+        },
+        "Start": 0,
+        "End": 6
+      }
+    ]
+  },
+  {
+    "Input": "aud$ 15",
+    "NotSupported": "javascript, python, java",
+    "Results": [
+      {
+        "Text": "aud$ 15",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "15",
+          "unit": "Australian dollar",
+          "isoCurrency": "AUD"
+        },
+        "Start": 0,
+        "End": 6
+      }
+    ]
+  },
+  {
+    "Input": "cad$ 15",
+    "NotSupported": "javascript, python, java",
+    "Results": [
+      {
+        "Text": "cad$ 15",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "15",
+          "unit": "Canadian dollar",
+          "isoCurrency": "CAD"
+        },
+        "Start": 0,
+        "End": 6
+      }
+    ]
+  },
+  {
+    "Input": "nzd$15",
+    "NotSupported": "javascript, python, java",
+    "Results": [
+      {
+        "Text": "nzd$15",
+        "TypeName": "currency",
+        "Resolution": {
+          "value": "15",
+          "unit": "New Zealand dollar",
+          "isoCurrency": "NZD"
+        },
+        "Start": 0,
+        "End": 5
+      }
+    ]
+  }
+]

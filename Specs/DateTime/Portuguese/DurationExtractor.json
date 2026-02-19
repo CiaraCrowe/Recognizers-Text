@@ -1,0 +1,278 @@
+[
+  {
+    "Input": "me vou por 3h",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3h",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 2
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 3 dias",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 dias",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 6
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 3,5 anos",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3,5 anos",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 8
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 3 h",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 h",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 3
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 3 horas",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 horas",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 7
+      }
+    ]
+  },
+  {
+    "Input": "me vou 3 dias",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 dias",
+        "Type": "duration",
+        "Start": 7,
+        "Length": 6
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 3 meses",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 meses",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 7
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 3 minutos",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 minutos",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 9
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 3 min",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3 min",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 5
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 3,5 segundos ",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "3,5 segundos",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 12
+      }
+    ]
+  },
+  {
+    "Input": "me vou por 123,45 seg",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "123,45 seg",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 10
+      }
+    ]
+  },
+  {
+    "Input": "me vou por duas semanas",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "duas semanas",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 12
+      }
+    ]
+  },
+  {
+    "Input": "me vou 20 minutos",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "20 minutos",
+        "Type": "duration",
+        "Start": 7,
+        "Length": 10
+      }
+    ]
+  },
+  {
+    "Input": "me vou por vinte e quatro horas",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "vinte e quatro horas",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 20
+      }
+    ]
+  },
+  {
+    "Input": "me vou por todo o dia",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "todo o dia",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 10
+      }
+    ]
+  },
+  {
+    "Input": "me vou por toda a semana",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "toda a semana",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 13
+      }
+    ]
+  },
+  {
+    "Input": "estarei fora toda a semana",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "toda a semana",
+        "Type": "duration",
+        "Start": 13,
+        "Length": 13
+      }
+    ]
+  },
+  {
+    "Input": "me vou por todo o mes",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "todo o mes",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 10
+      }
+    ]
+  },
+  {
+    "Input": "me vou por todo o ano",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "todo o ano",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 10
+      }
+    ]
+  },
+  {
+    "Input": "me vou por uma hora",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "uma hora",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 8
+      }
+    ]
+  },
+  {
+    "Input": "me vou por um ano",
+    "NotSupported": "javascript",
+    "Results": [
+      {
+        "Text": "um ano",
+        "Type": "duration",
+        "Start": 11,
+        "Length": 6
+      }
+    ]
+  },
+  {
+    "Input": "estivemos no paquistao por 2ys",
+    "NotSupported": "dotnet,javascript,python,java",
+    "Results": [
+      {
+        "Text": "2ys",
+        "Type": "duration",
+        "Start": 27,
+        "Length": 3
+      }
+    ]
+  },
+  {
+    "Input": "a estimativa do projeto é de 2 ys de duração",
+    "NotSupported": "dotnet,javascript,python,java",
+    "Results": [
+      {
+        "Text": "2 ys",
+        "Type": "duration",
+        "Start": 29,
+        "Length": 4
+      }
+    ]
+  }
+]

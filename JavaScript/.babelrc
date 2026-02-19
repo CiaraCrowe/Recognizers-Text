@@ -1,0 +1,13 @@
+{
+  "presets": [
+    [
+      "@ava/stage-4",
+      {
+        "modules": false
+      }
+    ]
+  ],
+  "plugins": [
+    "external-helpers"
+  ]
+}
